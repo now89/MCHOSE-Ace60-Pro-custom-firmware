@@ -15,6 +15,8 @@ browser-based config page. Built with AI assistance (Claude).
 
 Not supported: RGB lighting, remapping, more than six keys plus modifiers at once.
 
+By default the keyboard uses 0.80mm actuation, 0.50mm rapid trigger and 0.50mm bottom deadzone. Once the keyboard has been flashed it enters calibration mode (BEWARE THE KEYS ARE STILL ACTIVE) press every key fully once. To save the calibration settings and configure the keyboard settings use the html file included in the release.
+
 ## Recovery
 Unplug, hold **Esc + Ctrl**, plug in. This enters MCHOSE's bootloader; flash your stock firmware.
 Do not use the chip's ROM ISP to erase or unprotect it: that destroys the bootloader.
