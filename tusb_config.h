@@ -1,0 +1,13 @@
+#pragma once
+#define CFG_TUSB_MCU            OPT_MCU_CH32V307
+#define CFG_TUSB_OS             OPT_OS_NONE
+#define CFG_TUSB_RHPORT0_MODE   (OPT_MODE_DEVICE | OPT_MODE_HIGH_SPEED)
+#define CFG_TUD_WCH_USBIP_USBHS 1
+#define CFG_TUD_WCH_USBIP_USBFS 0
+#define CFG_TUD_ENDPOINT0_SIZE  64
+#define CFG_TUD_CDC             1
+#define CFG_TUD_CDC_RX_BUFSIZE  512
+#define CFG_TUD_CDC_TX_BUFSIZE  2048
+#define CFG_TUD_CDC_EP_BUFSIZE  512
+#define CFG_TUD_HID             1
+#define CFG_TUD_HID_EP_BUFSIZE  16
